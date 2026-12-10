@@ -66,7 +66,6 @@ PRODUCT_PACKAGES += \
     libjniuevent \
     RemotecontrolLogging \
     SuwCustomization \
-    TVAxel \
     ChromecastServiceAml \
     droidlogic-res \
     droidlogic.software.core \
